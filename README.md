@@ -26,6 +26,6 @@ Membuat tampilan form yang accessible menggunakan HTML dan CSS saja, tanpa JavaS
 2. Buka file `index.html` di browser
 
 atau ini link deploy ( contoh )
-
+https://abeyyyyyy.github.io/accessible-form-ui/
 
 Project ini hanya berupa UI statis dan dapat dikembangkan lebih lanjut menggunakan JavaScript agar menjadi interaktif.
