@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #efefef;
+  padding: 50px;
+}
+
+/* OUTER CARD */
+.card {
+  max-width: 1200px;
+  margin: auto;
+  background: #f9f9f9;
+  border: 3px solid #000;
+  border-radius: 30px;
+  padding: 60px;
+  display: flex;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+/* LEFT SIDE */
+.form-section {
+  flex: 1;
+}
+
+.form-group {
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+input {
+  padding: 18px;
+  border-radius: 15px;
+  border: 3px solid #000;
+  font-size: 20px;
+  background: white;
+}
+
+/* Placeholder color */
+input::placeholder {
+  color: #bbb;
+}
+
+/* Focus state */
+input:focus {
+  outline: 4px solid #444;
+}
+
+/* Error style */
+.error {
+  margin-top: 10px;
+  color: #d62828;
+  font-size: 18px;
+}
+
+input[aria-invalid="true"] {
+  border: 3px solid #d62828;
+}
+
+/* Password Wrapper */
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.eye-btn {
+  position: absolute;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Submit Button */
+.submit-btn {
+  margin-top: 20px;
+  padding: 20px;
+  font-size: 22px;
+  border-radius: 20px;
+  background: #000;
+  color: white;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+.submit-btn:focus {
+  outline: 4px solid #444;
+}
+
+/* RIGHT SIDE */
+.side-section {
+  width: 350px;
+  text-align: center;
+}
+
+/* Progress */
+.progress-wrapper {
+  margin-bottom: 40px;
+}
+
+.progress-circle {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  margin: auto;
+  background: conic-gradient(#000 0% 65%, #cfcfcf 65% 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.progress-circle::after {
+  content: "";
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  background: #f9f9f9;
+  border-radius: 50%;
+}
+
+.progress-circle span {
+  position: relative;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.progress-title {
+  margin-top: 20px;
+  font-size: 28px;
+}
+
+/* Checklist Box */
+.checklist-box {
+  background: #d9d9d9;
+  padding: 40px;
+  border-radius: 30px;
+  text-align: left;
+}
+
+.checklist-box ul {
+  list-style: none;
+}
+
+.checklist-box li {
+  font-size: 22px;
+  margin-bottom: 18px;
+}
+
+.checklist-box li.done {
+  text-decoration: line-through;
+  color: #777;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .card {
+    flex-direction: column;
+  }
+
+  .side-section {
+    width: 100%;
+  }
+}
